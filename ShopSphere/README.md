@@ -16,6 +16,15 @@ A responsive React storefront built with the Fake Store API. Users can browse pr
 - Loading, error, empty-cart, empty-results and 404 states
 - Responsive layout for mobile, tablet and desktop
 
+## Screenshots
+
+<img width="1887" height="955" alt="Screenshot 2026-12-11 205439" src="https://github.com/user-attachments/assets/239282c0-5acc-44cf-9fc9-16fa8b93179a" />
+<img width="1885" height="950" alt="Screenshot 2026-12-11 205458" src="https://github.com/user-attachments/assets/8871a65a-4f09-4a53-bf55-58d3318bad51" />
+<img width="1888" height="953" alt="Screenshot 2026-12-11 205522" src="https://github.com/user-attachments/assets/81611180-e3ec-42dc-a1c9-c874abd78069" />
+<img width="1911" height="962" alt="Screenshot 2026-12-11 205603" src="https://github.com/user-attachments/assets/cb05ad58-aa74-4436-8987-2fdeb4c7e016" />
+<img width="1878" height="935" alt="Screenshot 2026-12-11 205625" src="https://github.com/user-attachments/assets/d18150e4-66e8-465f-b47c-806163e2ed35" />
+<img width="1917" height="952" alt="Screenshot 2026-12-11 205638" src="https://github.com/user-attachments/assets/af7f3974-5278-4418-936b-b02251b63841" />
+
 ## Tech stack
 
 React, Vite, React Router, Context API, React Hooks, Fetch API, CSS, Lucide React and Fake Store API.
@@ -68,40 +77,3 @@ Deploy the repository to Vercel or Netlify. Use the following settings:
 - Output directory: `dist`
 
 For client-side routing, configure your host to rewrite unknown paths to `/index.html` (Vercel generally handles Vite SPA routing; for Netlify add a `_redirects` file containing `/* /index.html 200` in the public folder).
-
-## Git commit plan
-
-Make your own meaningful commits as you complete each stage. Suggested sequence:
-
-1. `chore: scaffold React app with Vite`
-2. `chore: install router and icon dependencies`
-3. `feat: add shared app layout and navigation`
-4. `feat: fetch products and categories from API`
-5. `feat: build responsive product cards and grid`
-6. `feat: add product search and category filter`
-7. `feat: add product sorting controls`
-8. `feat: implement product details route`
-9. `feat: add global cart context`
-10. `feat: implement cart quantity and removal controls`
-11. `feat: persist cart with localStorage`
-12. `feat: add wishlist and theme preferences`
-13. `feat: add demo checkout and not found page`
-14. `style: polish responsive storefront design`
-15. `docs: add setup and deployment instructions`
-
-Do not create fake commit history: commit the actual work as you progress.
-
-## AI usage note
-
-AI assistance was used to scaffold the project, suggest component organization, and help draft implementation code and documentation. Review, run, test and understand every component before submission. Update this note to accurately describe the assistance you used and the changes you made.
-
-## Before submission
-
-- [ ] Test product loading, search, category filter and sorting
-- [ ] Test details routes and invalid product IDs
-- [ ] Test add/remove/increase/decrease cart actions and totals
-- [ ] Refresh the page and confirm cart and wishlist persist
-- [ ] Test at mobile, tablet and desktop widths
-- [ ] Add your own desktop and mobile screenshots to the README
-- [ ] Push to a public GitHub repository
-- [ ] Deploy and add the live URL above
