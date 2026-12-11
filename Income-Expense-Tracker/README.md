@@ -58,12 +58,6 @@ git remote add origin https://github.com/YOUR_USERNAME/income-expense-tracker.gi
 git push -u origin main
 ```
 
-Make additional commits as you build and test features, for example:
-- `Add transaction form and validation`
-- `Build responsive dashboard layout`
-- `Implement localStorage and transaction filtering`
-- `Add CSV export and theme toggle`
-
 ## Deployment
 
 You can deploy this static project with GitHub Pages:
@@ -73,18 +67,3 @@ You can deploy this static project with GitHub Pages:
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select `main` and `/ (root)`, then save.
 5. Wait for GitHub Pages to publish the site and open the URL shown in the Pages section.
-
-## AI assistance disclosure
-
-AI assistance was used to help scaffold the initial HTML, CSS and JavaScript, suggest responsive styling, and review implementation details. The project owner should read, test and understand the code, make any required changes, and be prepared to explain the implementation during the project viva.
-
-## Suggested viva preparation
-
-Be ready to explain:
-- Why `defer` is used when loading `script.js`.
-- How `addEventListener` handles form submission and filtering.
-- How `reduce()` calculates income and expense totals.
-- Why `localStorage` is wrapped in `try/catch`.
-- How DOM nodes are created safely with `textContent`.
-- How CSS Grid, Flexbox and media queries create the responsive layout.
-- How CSV values are escaped before export.
