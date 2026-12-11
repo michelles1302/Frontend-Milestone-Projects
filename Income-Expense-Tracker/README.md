@@ -13,6 +13,11 @@ A responsive, browser-based personal finance tracker built with **HTML5, CSS3 an
 - Friendly empty states for a new account and for empty filter results.
 - `localStorage` persistence.
 
+## Screenshots
+<img width="1860" height="902" alt="Screenshot 2026-12-11 210650" src="https://github.com/user-attachments/assets/fe00646d-1c87-4642-bddb-2315f83010eb" />
+<img width="1877" height="897" alt="Screenshot 2026-12-11 210802" src="https://github.com/user-attachments/assets/eead0646-f14c-4917-bf36-bfba3769e0e1" />
+<img width="1866" height="896" alt="Screenshot 2026-12-11 211113" src="https://github.com/user-attachments/assets/250ac427-6133-4308-86b9-b537d06641d1" />
+
 ### Bonus features
 - Light/dark theme toggle (preference is saved).
 - Filter transactions by all, income or expenses.
